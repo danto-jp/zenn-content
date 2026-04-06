@@ -1,5 +1,5 @@
 ---
-title: "test2"
+title: "test3"
 emoji: "💭"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["rabee", "vscode", "shortcut", "ショートカット"]
@@ -9,4 +9,4 @@ publication_name: "rabee"
 
 
 
-test
+test3
