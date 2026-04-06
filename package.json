@@ -6,8 +6,7 @@
   "scripts": {
     "setup": "npm install",
     "preview": "npx zenn preview",
-    "new": "npx zenn new:article --slug",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "new": "npx zenn new:article --slug"
   },
   "repository": {
     "type": "git",
